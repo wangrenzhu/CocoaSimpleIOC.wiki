@@ -1,6 +1,6 @@
-Welcome to the SimpleIoc-For-Objective-c wiki!
+Welcome to the CocoaSimpleIOC wiki!
 
-This framework from Mvvmlight for c# transplanted to Objective-C  
+This framework from MVVMLight (for C#) transplanted into Objective-C  
 
 IOC Containers and MVVM
 Laurent Bugnion
